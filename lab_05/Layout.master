@@ -1,0 +1,74 @@
+<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Layout.master.cs" Inherits="lab_05.Layout" %>
+
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+    <title>Shop Hoa Tươi</title>
+    <link href="Content/bootstrap.min.css" rel="stylesheet" />
+    <style>
+        * {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-size: 14px;
+        }
+        .navbar {
+            background-color: #343a40;
+            padding: 1rem 0;
+        }
+        .navbar-brand {
+            color: white !important;
+            font-weight: bold;
+            margin-right: 2rem;
+        }
+        .navbar-nav .nav-link {
+            color: #adb5bd !important;
+            padding: 0.5rem 1rem;
+            margin: 0 0.25rem;
+        }
+        .navbar-nav .nav-link:hover,
+        .navbar-nav .nav-link.active {
+            background-color: #495057;
+            color: white !important;
+            border-radius: 4px;
+        }
+        .navbar-nav .nav-link.active {
+            background-color: #6c757d;
+        }
+        .navbar-right {
+            margin-left: auto;
+        }
+        .content-wrapper {
+            padding: 2rem 0;
+        }
+    </style>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">Shop Hoa Tươi</a>
+                <div class="navbar-nav">
+                    <asp:HyperLink ID="lnkXemHoa" runat="server" CssClass="nav-link" NavigateUrl="~/XemHoa.aspx">Xem hoa</asp:HyperLink>
+                    <asp:HyperLink ID="lnkTraCuu" runat="server" CssClass="nav-link" NavigateUrl="~/TraCuu.aspx">Tra cứu</asp:HyperLink>
+                    <asp:HyperLink ID="lnkThemHoa" runat="server" CssClass="nav-link" NavigateUrl="~/ThemHoa.aspx">Thêm hoa</asp:HyperLink>
+                </div>
+                <div class="navbar-nav navbar-right">
+                    <a class="nav-link" href="#">Sign Up</a>
+                    <a class="nav-link" href="#">Login</a>
+                </div>
+            </div>
+        </nav>
+        
+        <div class="container-fluid content-wrapper">
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+            </asp:ContentPlaceHolder>
+        </div>
+    </form>
+    <script src="Scripts/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
